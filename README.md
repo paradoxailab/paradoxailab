@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/tuUwEhMRa"><img src="https://img.shields.io/badge/Discord-ParadoxAI%20Lab-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.gg/"><img src="https://img.shields.io/badge/Discord-ParadoxAI%20Lab-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://paradoxailab.medium.com"><img src="https://img.shields.io/badge/Medium-ParadoxAI%20Lab-000000?logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://x.com/paradoxailab"><img src="https://img.shields.io/badge/X-%40paradoxailab-000000?logo=x&logoColor=white" alt="X"></a>
   <a href="https://www.linkedin.com/company/paradoxai-lab/"><img src="https://img.shields.io/badge/LinkedIn-ParadoxAI%20Lab-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -110,7 +110,7 @@ DPIIT-recognised startup under Startup India (DIPP269250) · StartinUP, Governme
 
 | | |
 |---|---|
-| 💬 Discord | [ParadoxAI Lab community](https://discord.gg/tuUwEhMRa) |
+| 💬 Discord | [ParadoxAI Lab community](https://discord.gg/) |
 | ✍️ Medium | [ParadoxAI Lab on Medium](https://paradoxailab.medium.com) |
 | 🧩 Slack | [ParadoxAI Lab workspace](https://join.slack.com/t/paradoxai-lab/shared_invite/zt-4kth91hbk-PdMxwFvLgVUwtmYfKHtGzg) (collaborators & partners) |
 | 🤗 Hugging Face | [PARADOXAIlabs](https://huggingface.co/PARADOXAIlabs) |
