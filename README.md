@@ -23,6 +23,7 @@
   <a href="https://www.youtube.com/@paradoxailab"><img src="https://img.shields.io/badge/YouTube-%40paradoxailab-FF0000?logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.instagram.com/paradoxailab/"><img src="https://img.shields.io/badge/Instagram-%40paradoxailab-E4405F?logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://paradoxailab.substack.com"><img src="https://img.shields.io/badge/Substack-ParadoxAI%20Lab-FF6719?logo=substack&logoColor=white" alt="Substack"></a>
+  <a href="https://www.reddit.com/user/paradoxailab/"><img src="https://img.shields.io/badge/Reddit-u%2Fparadoxailab-FF4500?logo=reddit&logoColor=white" alt="Reddit"></a>
   <a href="https://join.slack.com/t/paradoxai-lab/shared_invite/zt-4kth91hbk-PdMxwFvLgVUwtmYfKHtGzg"><img src="https://img.shields.io/badge/Slack-ParadoxAI%20Lab-4A154B?logo=slack&logoColor=white" alt="Slack"></a>
   <a href="mailto:info@paradoxailab.com"><img src="https://img.shields.io/badge/Email-info%40paradoxailab.com-555555?logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -119,7 +120,7 @@ DPIIT-recognised startup under Startup India (DIPP269250) · StartinUP, Governme
 | ▶️ YouTube | [@paradoxailab](https://www.youtube.com/@paradoxailab) |
 | 📸 Instagram | [@paradoxailab](https://www.instagram.com/paradoxailab/) |
 | 📰 Substack | [paradoxailab.substack.com](https://paradoxailab.substack.com) |
-| 👽 Reddit | r/ParadoxAILab (coming soon) |
+| 👽 Reddit | [u/paradoxailab](https://www.reddit.com/user/paradoxailab/) |
 | 🌐 Website | [paradoxailab.com](https://paradoxailab.com) |
 | ✉️ Email | [info@paradoxailab.com](mailto:info@paradoxailab.com) |
 
