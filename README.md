@@ -74,6 +74,16 @@ Compact, trained only on real sensor data, and **grown, not restarted**: each ge
 
 <sub>Foundation models run zero-shot with 512 h of history; Atlas uses 48. Full table, conditions and losses: [paradox-world-model](https://github.com/paradoxailab/paradox-world-model).</sub>
 
+## 🏆 Benchmarks
+
+We publish our own open leaderboards and enter other groups' benchmarks under their rules: **[atlas-benchmarks](https://github.com/paradoxailab/atlas-benchmarks)** — ParadoxBench (traffic and rainfall, incl. real sensor outages), PIAB (India PM2.5, 263 stations), Atlas World Dynamics 2025 (Earth system vs ECMWF, NOAA, CAMS) and Atlas-WX 2025 (8,791 stations). Anyone can submit.
+
+| External benchmark | Our entry | Status |
+|---|---|---|
+| [WEATHER-5K](https://github.com/taohan10200/WEATHER-5K) | Atlas-5K 25M: below every model on their public leaderboard at 24 h | [submitted](https://github.com/taohan10200/WEATHER-5K/issues/6) |
+| [GIFT-Eval](https://github.com/SalesforceAIResearch/gift-eval) | Atlas-TS (trained per dataset) | pre-registered, running |
+| [WeatherReal](https://github.com/microsoft/WeatherReal-Benchmark) | Atlas-WX | planned |
+
 ## 🛰️ Atlas: a live digital twin of India
 
 **Atlas 1.16 is live and free in your browser → [atlaswebapp.paradoxailab.com](https://atlaswebapp.paradoxailab.com)**
